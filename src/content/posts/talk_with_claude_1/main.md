@@ -1,11 +1,13 @@
 ---
-title: 与 Claude 的对话：如何设计一个敏捷且置信的评测集
+title: 深入理解敏捷且置信的评测集
 published: 2026-05-01
 description: 这篇文章记录了一次与 Claude 关于评测集构建的对话
 tags: [评测思考]
 category: 视频生成模型评测
-draft: false
+draft: true
 ---
+
+## 写在前面
 
 > 一次关于敏捷评测集设计的完整思考，整理成 Q&A。
 

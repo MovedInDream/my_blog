@@ -29,6 +29,10 @@ export default defineConfig({
 	site: "https://fuwari.vercel.app/",
 	base: "/",
 	trailingSlash: "always",
+	redirects: {
+		"/posts/evaluate_metric_gsb/": "/posts/llm_eval_understanding/main/",
+		"/posts/evaluate_metric_gsb/main/": "/posts/llm_eval_understanding/main/",
+	},
 	integrations: [
 		tailwind({
 			nesting: true,

@@ -26,7 +26,7 @@ export const siteConfig: SiteConfig = {
 		},
 	},
 	toc: {
-		enable: true, // Display the table of contents on the right side of the post
+		enable: true, // Display the table of contents in the left sidebar of a post
 		depth: 2, // Maximum heading depth to show in the table, from 1 to 3
 	},
 	favicon: [
@@ -43,6 +43,7 @@ export const navBarConfig: NavBarConfig = {
 	links: [
 		LinkPreset.Home,
 		LinkPreset.Archive,
+		{ name: "能力星图", url: "/posts/talk_with_claude_2/main/#task-capability-atlas", external: false },
 		LinkPreset.About,
 		// {
 		// 	name: "GitHub",
